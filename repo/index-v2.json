@@ -14,7 +14,7 @@
       }
     },
     "address": "https://pennico.github.io/tab-cast-fdroid/repo",
-    "timestamp": 1795824090000,
+    "timestamp": 1795870015000,
     "categories": {
       "Multimedia": {
         "name": {
@@ -31,7 +31,7 @@
           "Multimedia"
         ],
         "issueTracker": "https://github.com/pennico/tab-cast/issues",
-        "lastUpdated": 1795824087000,
+        "lastUpdated": 1795870011000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/pennico/tab-cast",
         "authorName": "pennico",
@@ -47,6 +47,87 @@
         "preferredSigner": "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37"
       },
       "versions": {
+        "a37a661318feabd9adf7ed1e6250cd760d706a7861025a73cda3b5f70ebe6f25": {
+          "added": 1795870011000,
+          "file": {
+            "name": "/dk.pennico.tabcast_18.apk",
+            "sha256": "a37a661318feabd9adf7ed1e6250cd760d706a7861025a73cda3b5f70ebe6f25",
+            "size": 25061641
+          },
+          "manifest": {
+            "nativecode": [
+              "armeabi-v7a"
+            ],
+            "versionName": "0.6.0-dev3",
+            "versionCode": 18,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.CHANGE_WIFI_MULTICAST_STATE"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_VIDEO"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.SYSTEM_ALERT_WINDOW"
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "dk.pennico.tabcast.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "4b4649d66d967868eb07640abfb3d354d855c0ceb6826efa2a06099d870076ab": {
           "added": 1795824087000,
           "file": {
@@ -218,7 +299,7 @@
           "Multimedia"
         ],
         "issueTracker": "https://github.com/pennico/tab-cast/issues",
-        "lastUpdated": 1795824085000,
+        "lastUpdated": 1795870010000,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/pennico/tab-cast",
         "authorName": "pennico",
@@ -234,6 +315,44 @@
         "preferredSigner": "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37"
       },
       "versions": {
+        "d474a1b6a12e83ca6c19cf531b63756c4dc47205ff6bf633d63f9d29329f4e48": {
+          "added": 1795870010000,
+          "file": {
+            "name": "/dk.pennico.tabcast.tv_16.apk",
+            "sha256": "d474a1b6a12e83ca6c19cf531b63756c4dc47205ff6bf633d63f9d29329f4e48",
+            "size": 5921536
+          },
+          "manifest": {
+            "versionName": "0.6.0-dev3",
+            "versionCode": 16,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        },
         "43250a8348beedf2ddce70c167ce2e6506352f76b8a0807b7a17e8933dc839eb": {
           "added": 1795824085000,
           "file": {
@@ -282,44 +401,6 @@
           "manifest": {
             "versionName": "0.6.0-dev1",
             "versionCode": 14,
-            "usesSdk": {
-              "minSdkVersion": 26,
-              "targetSdkVersion": 34
-            },
-            "signer": {
-              "sha256": [
-                "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.INTERNET"
-              },
-              {
-                "name": "android.permission.ACCESS_NETWORK_STATE"
-              },
-              {
-                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
-              },
-              {
-                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
-              },
-              {
-                "name": "android.permission.WAKE_LOCK"
-              }
-            ]
-          }
-        },
-        "71b7e1d30ea4443a2aa1a5fca64d836928b30b2062d5c86739d4683730ab59d5": {
-          "added": 1795649781000,
-          "file": {
-            "name": "/dk.pennico.tabcast.tv_13.apk",
-            "sha256": "71b7e1d30ea4443a2aa1a5fca64d836928b30b2062d5c86739d4683730ab59d5",
-            "size": 5907156
-          },
-          "manifest": {
-            "versionName": "0.5.4",
-            "versionCode": 13,
             "usesSdk": {
               "minSdkVersion": 26,
               "targetSdkVersion": 34
