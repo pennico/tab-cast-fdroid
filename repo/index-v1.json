@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1795870015000,
+    "timestamp": 1796331651000,
     "version": 20002,
     "name": "Tab Cast",
     "icon": "tab-cast.png",
@@ -17,7 +17,7 @@
       "categories": [
         "Multimedia"
       ],
-      "suggestedVersionCode": "18",
+      "suggestedVersionCode": "19",
       "description": "An Android tablet app that finds the video on any web page and casts it to\nTab Cast TV, an FCast receiver or a Chromecast, without Google Play Services.\nIt also casts files from the tablet and mirrors the tablet's screen.\n\nFree software (GPL-3.0-or-later). Source code: https://github.com/pennico/tab-cast",
       "issueTracker": "https://github.com/pennico/tab-cast/issues",
       "license": "GPL-3.0-or-later",
@@ -26,10 +26,10 @@
       "summary": "Casts the video of any web page from the tablet to the TV",
       "added": 1795684047000,
       "packageName": "dk.pennico.tabcast",
-      "lastUpdated": 1795870011000,
+      "lastUpdated": 1796331647000,
       "localized": {
         "en-US": {
-          "whatsNew": "Preview: a new look. A grey toolbar with round play buttons, a status panel that shows what is on the TV (tap the time line to jump) and the TV volume; a list on the left with what to cast, your TVs (tap one to cast to it) and settings; a striped start page and Cast list. In portrait the list on the left folds away behind its button.\n"
+          "whatsNew": "Tab Cast 0.6.0: the new look of the 0.6 previews is now the release, and the app has a new icon, the same TV icon as Tab Cast TV.\n"
         }
       }
     },
@@ -38,7 +38,7 @@
       "categories": [
         "Multimedia"
       ],
-      "suggestedVersionCode": "16",
+      "suggestedVersionCode": "17",
       "description": "A browser for Android TV that plays a web page's video full screen,\ncontrolled from the Tab Cast tablet app or a web remote.\n\nFree software (GPL-3.0-or-later). Source code: https://github.com/pennico/tab-cast",
       "issueTracker": "https://github.com/pennico/tab-cast/issues",
       "license": "GPL-3.0-or-later",
@@ -47,16 +47,107 @@
       "summary": "The browser on the TV that Tab Cast controls",
       "added": 1795635437000,
       "packageName": "dk.pennico.tabcast.tv",
-      "lastUpdated": 1795870010000,
+      "lastUpdated": 1796331645000,
       "localized": {
         "en-US": {
-          "whatsNew": "Preview: a new look. The start screen has a grey top bar with a status panel, a list on the left (Sites, Recent, Test videos, paired devices, updates) and a striped list you move through with the remote: OK opens a page, holding OK removes it. The TV player is unchanged.\n"
+          "whatsNew": "Tab Cast TV 0.6.0: the new start screen of the 0.6 previews is now the release, and the tablet app and Tab Cast for Mac now use the same TV icon.\n"
         }
       }
     }
   ],
   "packages": {
     "dk.pennico.tabcast": [
+      {
+        "added": 1796331647000,
+        "apkName": "dk.pennico.tabcast_19.apk",
+        "hash": "c4f872039def63d7b315f08659de6a4e38234bac2028ef3190234113d2b1ef1c",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "armeabi-v7a"
+        ],
+        "packageName": "dk.pennico.tabcast",
+        "sig": "6f8688e90023b803c02882581a49a23d",
+        "signer": "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37",
+        "size": 25061477,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.REQUEST_INSTALL_PACKAGES",
+            null
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_VIDEO",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.SYSTEM_ALERT_WINDOW",
+            null
+          ],
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "dk.pennico.tabcast.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 19,
+        "versionName": "0.6.0"
+      },
       {
         "added": 1795870011000,
         "apkName": "dk.pennico.tabcast_18.apk",
@@ -238,20 +329,19 @@
         ],
         "versionCode": 17,
         "versionName": "0.6.0-dev2"
-      },
+      }
+    ],
+    "dk.pennico.tabcast.tv": [
       {
-        "added": 1795684047000,
-        "apkName": "dk.pennico.tabcast_16.apk",
-        "hash": "51b96dcb2475ae5fe4b81dfb9859ab8121d7b774e44b3d817002f24cc4eeab40",
+        "added": 1796331645000,
+        "apkName": "dk.pennico.tabcast.tv_17.apk",
+        "hash": "dc12027df9a10d1c2d421010a924488f896a939f1fcdd597a9b396d0e298c7b3",
         "hashType": "sha256",
         "minSdkVersion": 26,
-        "nativecode": [
-          "armeabi-v7a"
-        ],
-        "packageName": "dk.pennico.tabcast",
+        "packageName": "dk.pennico.tabcast.tv",
         "sig": "6f8688e90023b803c02882581a49a23d",
         "signer": "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37",
-        "size": 25038749,
+        "size": 5921484,
         "targetSdkVersion": 34,
         "uses-permission": [
           [
@@ -263,75 +353,21 @@
             null
           ],
           [
-            "android.permission.ACCESS_WIFI_STATE",
+            "android.permission.REQUEST_INSTALL_PACKAGES",
             null
           ],
           [
-            "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
             null
           ],
           [
             "android.permission.WAKE_LOCK",
             null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
-            null
-          ],
-          [
-            "android.permission.READ_MEDIA_VIDEO",
-            null
-          ],
-          [
-            "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
-            null
-          ],
-          [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            32
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
-            null
-          ],
-          [
-            "android.permission.RECORD_AUDIO",
-            null
-          ],
-          [
-            "android.permission.SYSTEM_ALERT_WINDOW",
-            null
-          ],
-          [
-            "android.permission.MANAGE_EXTERNAL_STORAGE",
-            null
-          ],
-          [
-            "dk.pennico.tabcast.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
           ]
         ],
-        "versionCode": 16,
-        "versionName": "0.5.4.1"
-      }
-    ],
-    "dk.pennico.tabcast.tv": [
+        "versionCode": 17,
+        "versionName": "0.6.0"
+      },
       {
         "added": 1795870010000,
         "apkName": "dk.pennico.tabcast.tv_16.apk",
@@ -403,42 +439,6 @@
         ],
         "versionCode": 15,
         "versionName": "0.6.0-dev2"
-      },
-      {
-        "added": 1795689866000,
-        "apkName": "dk.pennico.tabcast.tv_14.apk",
-        "hash": "2745c1cac00188b1c8784bd65ed92a0117684f579a309063d2fe1fdb1b14550d",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "packageName": "dk.pennico.tabcast.tv",
-        "sig": "6f8688e90023b803c02882581a49a23d",
-        "signer": "4ea83c17dc2043038ead0b9750b06ca9691185588ee93d89b6dcbe95f1076d37",
-        "size": 5908448,
-        "targetSdkVersion": 34,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.REQUEST_INSTALL_PACKAGES",
-            null
-          ],
-          [
-            "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ]
-        ],
-        "versionCode": 14,
-        "versionName": "0.6.0-dev1"
       }
     ]
   }
